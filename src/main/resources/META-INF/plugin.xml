@@ -1,0 +1,28 @@
+<idea-plugin require-restart="true">
+  <id>dev.tabgroups.cpp</id>
+  <name>C++ Tab Groups</name>
+  <vendor>Local</vendor>
+  <description><![CDATA[Shows related files, such as a C++ header and its source file, as one editor tab with a button for each file. Choose the extensions in Settings | Tools | Tab Groups.]]></description>
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <postStartupActivity implementation="dev.tabgroups.TabGroupStartup"/>
+    <editorTabTitleProvider implementation="dev.tabgroups.GroupTitleProvider" order="first"/>
+    <actionPromoter implementation="dev.tabgroups.SwitchFilePromoter"/>
+    <virtualFilePreCloseCheck implementation="dev.tabgroups.HiddenFileCloseCheck"/>
+    <applicationConfigurable parentId="tools" id="dev.tabgroups.settings" displayName="Tab Groups"
+                             instance="dev.tabgroups.TabGroupConfigurable"/>
+  </extensions>
+
+  <actions>
+    <group id="CppTabGroups.Buttons" class="dev.tabgroups.SegmentGroup">
+      <add-to-group group-id="EditorTabActionGroup" anchor="last"/>
+    </group>
+    <action id="CppTabGroups.Toggle" class="dev.tabgroups.ToggleGroupingAction" text="Group Related Tabs">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+    </action>
+    <action id="CppTabGroups.SwitchFile" class="dev.tabgroups.SwitchFileAction" text="Switch Between Grouped Files">
+      <keyboard-shortcut keymap="$default" first-keystroke="control O"/>
+    </action>
+  </actions>
+</idea-plugin>
