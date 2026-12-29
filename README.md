@@ -9,7 +9,18 @@ Turn it off with **Tools > Group Related Tabs**.
 Each file keeps its own platform tab, and the inactive one is hidden. `TabGroupService` holds all the code
 that depends on platform internals, so look there first when a Rider update breaks something.
 
+## Install
+
+Requires Rider 2026.3. Other versions are not supported, because the plugin relies on Rider internals.
+
+1. Download the plugin zip from [Releases](https://github.com/kevinrmahoney/RiderTabGroups/releases).
+   If there is none for your version, build it as described below. Do not unpack the zip.
+2. In Rider, open **Settings > Plugins**, click the gear icon and choose **Install Plugin from Disk**.
+3. Select the zip and restart Rider.
+
 ## Build
+
+Set `riderPath` in `gradle.properties` to your Rider folder first.
 
 Gradle needs Java 25. Rider's own runtime works:
 
@@ -20,3 +31,7 @@ $env:JAVA_HOME = "C:\Program Files\JetBrains\JetBrains Rider 2026.3.2\jbr"
 .\gradlew.bat runRider      # separate Rider with the plugin
 .\gradlew.bat buildPlugin   # zip in build\distributions
 ```
+
+## License
+
+[MIT](LICENSE)
