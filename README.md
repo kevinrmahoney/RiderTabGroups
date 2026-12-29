@@ -23,12 +23,12 @@ By default, it groups header and source files for C++, but extension groupings c
 
 ## Install
 
-Requires Rider 2026.3. Other versions are not supported, because the plugin relies on Rider internals.
-
 1. Download the plugin zip from [Releases](https://github.com/kevinrmahoney/RiderTabGroups/releases).
    If there is none for your version, build it as described below. Do not unpack the zip.
 2. In Rider, open **Settings > Plugins**, click the gear icon and choose **Install Plugin from Disk**.
 3. Select the zip and restart Rider.
+
+Check the release notes for which versions it works on.
 
 ## Build
 
