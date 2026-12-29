@@ -9,6 +9,18 @@ Turn it off with **Tools > Group Related Tabs**.
 Each file keeps its own platform tab, and the inactive one is hidden. `TabGroupService` holds all the code
 that depends on platform internals, so look there first when a Rider update breaks something.
 
+## Example
+Go from this:
+<img width="1061" height="85" alt="image" src="https://github.com/user-attachments/assets/22e94029-b68c-4674-9ac4-62bbb22eedc5" />
+
+To this:
+<img width="1062" height="43" alt="image" src="https://github.com/user-attachments/assets/b244dd4f-4c98-4d8a-b1bc-52a120ee1de2" />
+
+By default, it groups header and source files for C++, but extension groupings can be edited in the settings for Tab Groups:
+<img width="884" height="692" alt="image" src="https://github.com/user-attachments/assets/7f9ab1f6-ac33-4d5a-8cfe-179918486e48" />
+
+
+
 ## Install
 
 Requires Rider 2026.3. Other versions are not supported, because the plugin relies on Rider internals.
