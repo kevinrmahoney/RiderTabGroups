@@ -35,3 +35,10 @@ $env:JAVA_HOME = "C:\Program Files\JetBrains\JetBrains Rider 2026.3.2\jbr"
 ## License
 
 [MIT](LICENSE)
+
+## Support
+Contact me at kevinraymahoney@gmail.com
+Feel free to submit PRs or throw me suggestions
+
+## Like it? Buy me a coffee!
+Consider throwing me a dollar: https://www.buymeacoffee.com/kevinraymai
