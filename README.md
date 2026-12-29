@@ -1,4 +1,4 @@
-# C++ Tab Groups for Rider
+# Tab Groups for Rider
 
 Shows `Foo.h` and `Foo.cpp` as one editor tab with a button for each file.
 A dimmed button means that file exists but is not open; click it to open it.
